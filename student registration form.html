@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students Registration Forms</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+    <link rel="stylesheet" href="Formsstyle.css">
+    
+</head>
+<body>
+    <div class="student-registration-form">
+
+    <div class="navbar">
+    <h2>Students Registration Forms</h2> 
+    </div>
+    
+
+    <div class="Section-title">
+        <h2 style="border-bottom: 2px solid #114b92; padding-bottom: 8px;">Personal Information</h2>
+    </div>
+
+
+        <form>
+            <div class="row">
+      <div class="input-box">
+       <label>Student Name <span class="asterisk">*</span></label>
+       <br>
+            <input type="text" placeholder="Enter Student Name">
+       </div>
+     <div class="input-box">
+       <label>Father's Name <span class="asterisk">*</span></label>
+       <br>
+            <input type="text" placeholder="Enter father's name">
+       </div>
+         </div>
+    
+    
+
+
+   <div class="row">
+      <div class="input-box">
+       <label>Mother's Name <span class="asterisk">*</span></label>
+       <br>
+            <input type="text" placeholder="Enter Mother's name">
+       </div>
+     <div class="input-box">
+       <label>Date of Birth <span class="asterisk">*</span></label>
+       <br>
+            <input type="text" placeholder="dd/mm/yyyy">
+            <div class="calendar-icon">
+<i class="fa-regular fa-calender"></i>
+            </div>
+       </div>
+         </div>
+    
+    
+
+
+    <div class="row">
+      <div class="input-box">
+       <label>Gender <span class="asterisk">*</span></label>
+       <br>
+     <input type="radio" name="gender">Male 
+     <input type="radio" name="gender">Female   
+       <input type="radio" name="gender">Other
+
+       </div>
+     <div class="input-box">
+       <label>Blood Group <span class="asterisk">*</span></label>
+       <br>
+            <select id="Blood-Group">
+   <option value="Blood-Group">Select Blood Group</option>
+  <option value="A+">A+</option>
+  <option value="A-">A-</option>
+  <option value="B+">B+</option>
+  <option value="B-">B-</option>
+  <option value="O+">O+</option>
+  <option value="O-">O-</option>
+  <option value="AB+">AB+</option>
+  <option value="AB-">AB-</option>
+<br>
+ </select>
+       </div>
+         </div>
+    
+
+
+ <div class="row">
+      <div class="input-box">
+       <label>Email Address<span class="asterisk">*</span></label>
+       <br>
+            <input type="email" placeholder="Enter email address">
+       </div>
+     <div class="input-box">
+       <label>Phone Number <span class="asterisk">*</span></label>
+       <br>
+            <input type="integer" placeholder="Enter phone number">
+            
+       </div>
+         </div>
+    
+<div class="address-box">
+    <label>Address<span class="asterisk">*</span></label>
+    <br>
+    <input type="address" placeholder=" Enter full address">
+</div>
+
+<br>
+<div class="row">
+    <div class="input-box">
+        <label>City<span class="asterisk">*</span></label>
+        <br>
+        <input type="text" placeholder="Enter city">
+    </div>
+    <div class="input-box">
+         <label>State<span class="asterisk">*</span></label>
+        <br>
+        <input type="text" placeholder="Enter state">
+    </div>
+     <div class="input-box">
+         <label>Pincode<span class="asterisk">*</span></label>
+        <br>
+        <input type="integer" placeholder="Enter pincode">
+    </div>
+    
+</div>
+
+<br>
+<div class="Academic-section">
+    <h2>Academic Information</h2>
+    <hr>
+</div>
+
+<br>
+<div class="row">
+    <div class="input-box">
+        <label>Class/Grades<span class="asterisk">*</span></label>
+        <br>
+        <select>
+            <option value="class">Select Class</option>
+            <option>Class 1</option>
+            <option>Class 2</option>
+<option> Class 3</option>
+<option>Class 4</option>
+<option>Class 5</option>
+<option>Class 6</option>
+<option>Class 7</option>
+<option>Class 8</option>
+<option>Class 9</option>
+<option>Class 10</option>
+        </select>
+    </div>
+    <br>
+<div class="input-box">
+        <label>Roll Number<span class="asterisk">*</span></label>
+        <br>
+        <input type="number" placeholder="Enter roll number">
+    </div>
+
+  <br>
+</div>
+
+<br>
+<div class="subject">
+        <label>Subject<span class="asterisk">*</span></label>
+        <br>
+    <div class="check-group">
+        <input type="checkbox">English
+        <input type="checkbox">Biology
+        <input type="checkbox">Math
+<input type="checkbox">Chemistry
+        <input type="checkbox">Physics
+<input type="checkbox">Urdu
+<input type="checkbox">Islamiyat
+        <input type="checkbox">Computer
+    </div>    
+    
+</div>
+<br>
+<div class="hobbies">
+    <label>Hobbies<span class="asterisk">*</span></label>
+    <br>
+    <div class="check-group">
+        <input type="checkbox">Reading
+        <input type="checkbox">Music
+<input type="checkbox">Sports
+<input type="checkbox">Drawing
+<input type="checkbox">Travelling
+
+    </div>
+</div>
+<br>
+
+<div class="Button">
+    <button class="submit">Submit</button>
+    <button class="reset" type="reset">reset</button>
+</div>
+
+</form>
+</div>
+</div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
